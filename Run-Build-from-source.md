@@ -26,4 +26,4 @@ In your Terminal, run `PyInstaller -n Helium -i icon.ico browser/__main__.py`
 
 ## For Windows
 
-Its basically the same, but we rename __main__.py to __main__.pyw (both in terminal, and in the browser/ directory)
+Its basically the same, but we rename \_\_main\_\_.py to \_\_main\_\_.pyw (both in terminal, and in the browser/ directory)
