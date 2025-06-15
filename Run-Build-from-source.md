@@ -20,13 +20,11 @@ In your Terminal, run `python3 browser/` (for *nix), for Windows run `python bro
 > Please for the love of god do this in a python environment.  
 > Unless you are happy with the executable being 2GB.
 
-Install PyInstaller via pip `pip install PyInstaller`  
-
-Convert logo.png to logo.ico and put it in the directory you extracted
+Install PyInstaller via pip `pip install nuitka`  
 
 ## For *nix
 
-In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.py --strip`
+In your Terminal, run `nuitka --standalone --onefile --linux-onefile-icon=logo.png --output-filename=Helium --nofollow-imports --enable-plugins=pyside6 browser/__main__.py`
 
 ## For Windows
 
