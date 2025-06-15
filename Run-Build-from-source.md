@@ -32,4 +32,8 @@ In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.py --st
 
 Rename `__main__.py` to `__main__.pyw`
 
-In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.pyw --strip`
+In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.pyw --strip`  
+
+OR if you want an icon  
+
+In your Terminal, run `python3 -m PyInstaller -n Helium -i <path to icon>.ico browser/__main__.pyw --strip`
