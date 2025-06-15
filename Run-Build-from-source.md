@@ -26,8 +26,10 @@ Convert logo.png to logo.ico and put it in the directory you extracted
 
 ## For *nix
 
-In your Terminal, run `python3 -m PyInstaller -n Helium -i icon.ico browser/__main__.py --clean --strip`
+In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.py --strip`
 
 ## For Windows
 
-Its basically the same, but we rename \_\_main\_\_.py to \_\_main\_\_.pyw (both in terminal, and in the browser/ directory)
+Rename `__main__.py` to `__main__.pyw`
+
+In your Terminal, run `python3 -m PyInstaller -n Helium browser/__main__.pyw --strip`
