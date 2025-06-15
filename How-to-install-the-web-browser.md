@@ -7,4 +7,4 @@
 
 ***
 
-Doesn't work? Try 
+Doesn't work? Try [Run/Build from source](https://github.com/KryteOrg/Helium/wiki/Run-Build-from-source)
