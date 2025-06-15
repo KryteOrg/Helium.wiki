@@ -7,4 +7,4 @@
 
 ***
 
-For running on windows (advise you not to since its broken right now). Refer to [Run/Build from source](https://github.com/KryteOrg/Helium/wiki/Run-Build-from-source)  
+Doesn't work? Try 
