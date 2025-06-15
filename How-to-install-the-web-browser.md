@@ -1,7 +1,9 @@
 # Installing
 
 1. Go to the **Releases**, and pick the **Version** you want to install  
-2. Run the executable  
+2. Download the **archive** for your **platform**
+3. Extract the **archive**
+4. Run the executable  
 
 ***
 
