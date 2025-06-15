@@ -26,4 +26,4 @@ In your Terminal, run `nuitka --standalone --onefile --linux-onefile-icon=logo.p
 
 Rename `__main__.py` to `__main__.pyw`
 
-In your Terminal, run `nuitka --standalone --onefile --windows-icon=<icon path>.ico --output-filename=Helium.exe __main__.pyw`  
+In your Terminal, run `nuitka --standalone --onefile --windows-icon-from-ico=logo.ico --output-filename=Helium.exe browser/__main__.pyw`  
